@@ -1,0 +1,29 @@
+.changer li {
+  cursor: pointer;
+  padding: 10px;
+  border: 2px solid transparent;
+  transition: border 0.3s;
+}
+.changer{
+    margin-top:30%;
+    color:white;
+    font-size:large;
+}
+.orange{
+    color:orange;
+}
+
+ul{
+    display:flex;
+    flex-wrap:nowrap;
+}
+.video-changer img {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+.changing-comp{
+    display:flex;
+    justify-content:space-between;
+    margin: 0 5% 0 5%;
+}
